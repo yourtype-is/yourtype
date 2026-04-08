@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"/usr/local/bin:$PATH\")",
+      "Bash(npm run:*)",
+      "Bash(pkill -f \"next dev\")"
+    ]
+  }
+}
